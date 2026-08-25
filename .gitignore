@@ -1,5 +1,4 @@
 # Environment
-.env
 
 # Gradle
 .gradle/
@@ -18,3 +17,4 @@ logs/
 
 # OS
 .DS_Store
+node_modules
